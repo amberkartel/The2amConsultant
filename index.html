@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The 2am Consultant | Premium Printing, Branding & Custom Packaging</title>
+
+  <link rel="icon" type="image/png" href="IMG_0336.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://the2amconsultant.surge.sh/" />
+  <meta property="og:title" content="The 2am Consultant | Premium Printing, Branding & Custom Packaging" />
+  <meta property="og:description" content="Elevate your physical presence with high-impact print, bespoke merchandise branding, and precision packaging solutions." />
+  <meta property="og:image" content="https://the2amconsultant.surge.sh/IMG_0337.png" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://the2amconsultant.surge.sh/" />
+  <meta name="twitter:title" content="The 2am Consultant | Premium Printing, Branding & Custom Packaging" />
+  <meta name="twitter:description" content="Elevate your physical presence with high-impact print, bespoke merchandise branding, and precision packaging solutions." />
+  <meta name="twitter:image" content="https://the2amconsultant.surge.sh/IMG_0337.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-dark: #07090e;
+      --bg-card: rgba(19, 23, 34, 0.7);
+      --accent: #ffb800;
+      --accent-glow: rgba(255, 184, 0, 0.35);
+      --text-main: #f5f5f0;
+      --text-muted: #94a3b8;
+      --border: rgba(255, 255, 255, 0.12);
+      --font-heading: 'Playfair Display', serif;
+      --font-body: 'Inter', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      overflow-x: hidden;
+      perspective: 1200px;
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(255, 184, 0, 0.08) 0%, transparent 60%),
+        radial-gradient(circle at 80% 50%, rgba(15, 23, 42, 0.6) 0%, transparent 50%);
+    }
+
+    /* NAVIGATION */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 8%;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      background: rgba(7, 9, 14, 0.85);
+      backdrop-filter: blur(16px);
+      z-index: 100;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+
+    .logo {
+      font-family: var(--font-heading);
+      font-size: 1.4rem;
+      font-weight: 600;
+      letter-spacing: -0.5px;
+      color: var(--text-main);
+      text-shadow: 0 2px 10px rgba(255, 255, 255, 0.1);
+      text-decoration: none;
+    }
+
+    .logo span {
+      color: var(--accent);
+      text-shadow: 0 0 12px var(--accent-glow);
+    }
+
+    .nav-time {
+      font-size: 0.85rem;
+      color: var(--accent);
+      font-family: monospace;
+      border: 1px solid var(--border);
+      background: rgba(255, 184, 0, 0.05);
+      padding: 6px 14px;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #ffc837, #ffb800);
+      color: #000;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      box-shadow: 0 6px 20px var(--accent-glow);
+      display: inline-block;
+      transform-style: preserve-3d;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px) translateZ(10px) scale(1.02);
+      box-shadow: 0 12px 28px rgba(255, 184, 0, 0.5);
+    }
+
+    /* HERO */
+    .hero {
+      padding: 140px 8% 80px;
+      max-width: 1200px;
+      margin: 0 auto;
+      text-align: center;
+      transform-style: preserve-3d;
+    }
+
+    .hero-tag {
+      color: var(--accent);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-weight: 600;
+      margin-bottom: 20px;
+      display: inline-block;
+      padding: 6px 16px;
+      background: rgba(255, 184, 0, 0.08);
+      border: 1px solid rgba(255, 184, 0, 0.2);
+      border-radius: 30px;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    }
+
+    .hero h1 {
+      font-family: var(--font-heading);
+      font-size: clamp(2.8rem, 5.5vw, 4.5rem);
+      line-height: 1.15;
+      margin-bottom: 24px;
+      font-weight: 600;
+      text-shadow: 0 10px 30px rgba(0,0,0,0.8);
+      transition: transform 0.2s ease-out;
+    }
+
+    .hero p {
+      font-size: 1.25rem;
+      color: var(--text-muted);
+      max-width: 680px;
+      margin: 0 auto 40px;
+      text-shadow: 0 4px 12px rgba(0,0,0,0.6);
+    }
+
+    /* VIDEO */
+    .video-section {
+      max-width: 1100px;
+      margin: 20px auto 120px;
+      padding: 0 5%;
+      perspective: 1000px;
+    }
+
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow:
+        0 30px 80px rgba(0, 0, 0, 0.9),
+        0 0 40px rgba(255, 184, 0, 0.1);
+      background: var(--bg-card);
+      backdrop-filter: blur(12px);
+      transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.5s ease;
+      transform-style: preserve-3d;
+    }
+
+    .video-wrapper:hover {
+      transform: translateY(-8px) rotateX(2deg) rotateY(-1deg);
+      box-shadow:
+        0 45px 100px rgba(0, 0, 0, 0.95),
+        0 0 60px rgba(255, 184, 0, 0.2);
+    }
+
+    .video-wrapper video {
+      width: 100%;
+      height: auto;
+      display: block;
+      pointer-events: none;
+    }
+
+    .video-shield {
+      position: absolute;
+      inset: 0;
+      z-index: 10;
+      background: transparent;
+    }
+
+    /* CAPABILITIES */
+    .capabilities-detail {
+      padding: 100px 8%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .capability-block {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      margin-bottom: 100px;
+      transform-style: preserve-3d;
+    }
+
+    .capability-block:nth-child(even) {
+      direction: rtl;
+    }
+
+    .capability-block:nth-child(even) .cap-text {
+      direction: ltr;
+    }
+
+    .cap-text h2 {
+      font-family: var(--font-heading);
+      font-size: 2.5rem;
+      color: var(--accent);
+      margin-bottom: 20px;
+      text-shadow: 0 4px 15px var(--accent-glow);
+    }
+
+    .cap-text p {
+      font-size: 1.1rem;
+      color: var(--text-main);
+      margin-bottom: 20px;
+      opacity: 0.9;
+    }
+
+    /* WIDE 1200:630 GLASS GIF VISUAL */
+    .cap-visual {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1200 / 630;
+      padding: 0;
+      overflow: hidden;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      backdrop-filter: blur(12px);
+      box-shadow:
+        0 20px 40px rgba(0,0,0,0.5),
+        inset 0 1px 0 rgba(255,255,255,0.05);
+      transform: translateZ(10px);
+      transition:
+        transform 0.4s cubic-bezier(0.25, 1, 0.5, 1),
+        box-shadow 0.4s ease,
+        border-color 0.3s ease;
+      transform-style: preserve-3d;
+    }
+
+    .cap-visual::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(
+        135deg,
+        rgba(255,255,255,0.08),
+        transparent 35%,
+        transparent 65%,
+        rgba(255,184,0,0.04)
+      );
+      z-index: 2;
+    }
+
+    .cap-visual img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      position: relative;
+      z-index: 1;
+    }
+
+    .capability-block:hover .cap-visual {
+      transform: translateZ(30px) rotateX(2deg) rotateY(-1deg);
+      border-color: rgba(255, 184, 0, 0.3);
+      box-shadow:
+        0 30px 60px rgba(0,0,0,0.75),
+        0 0 35px rgba(255,184,0,0.15),
+        inset 0 1px 0 rgba(255,255,255,0.08);
+    }
+
+    /* SERVICES */
+    .services {
+      padding: 100px 8%;
+      background: linear-gradient(
+        180deg,
+        rgba(7, 9, 14, 0) 0%,
+        rgba(13, 17, 26, 0.8) 100%
+      );
+      border-top: 1px solid var(--border);
+    }
+
+    .section-title {
+      font-family: var(--font-heading);
+      font-size: 2.5rem;
+      margin-bottom: 60px;
+      text-align: center;
+      text-shadow: 0 4px 20px rgba(0,0,0,0.8);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 32px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .card-3d-wrap {
+      perspective: 1000px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 40px;
+      border-radius: 16px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+      transition:
+        transform 0.15s ease-out,
+        box-shadow 0.15s ease-out,
+        border-color 0.3s ease;
+      transform-style: preserve-3d;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .card:hover {
+      border-color: rgba(255, 184, 0, 0.4);
+      box-shadow:
+        0 30px 60px rgba(0,0,0,0.8),
+        0 0 30px rgba(255, 184, 0, 0.15);
+    }
+
+    .card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 14px;
+      transform: translateZ(25px);
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 28px;
+      transform: translateZ(15px);
+    }
+
+    .card .price {
+      font-size: 1.2rem;
+      color: var(--accent);
+      font-weight: 600;
+      transform: translateZ(30px);
+      text-shadow: 0 0 10px var(--accent-glow);
+    }
+
+    /* FOOTER */
+    footer {
+      padding: 60px 8%;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      background: rgba(7, 9, 14, 0.9);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .capability-block {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        margin-bottom: 70px;
+      }
+
+      .capability-block:nth-child(even) {
+        direction: ltr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        padding: 15px 5%;
+      }
+
+      .logo {
+        font-size: 1.2rem;
+      }
+
+      .hero {
+        padding: 100px 5% 60px;
+      }
+
+      .nav-time {
+        display: none;
+      }
+
+      .capabilities-detail {
+        padding: 70px 5%;
+      }
+
+      .cap-text h2 {
+        font-size: 2rem;
+      }
+
+      .cap-text p {
+        font-size: 1rem;
+      }
+
+      .cap-visual {
+        border-radius: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="#" class="logo">The 2am <span>Consultant</span></a>
+    <div class="nav-time" id="clock">--:--:-- WAT</div>
+    <a href="https://wa.me/2347016970804" class="btn-primary" target="_blank" rel="noopener">
+      Request Quote
+    </a>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="hero">
+    <div class="hero-tag">Print • Brand • Package</div>
+    <h1 id="tiltHeading">Bring Your Physical Brand to Life.</h1>
+    <p>
+      Precision printing, bespoke corporate branding, and custom structural packaging
+      designed to make your products impossible to ignore.
+    </p>
+    <a href="#quote" class="btn-primary" style="padding: 16px 40px; font-size: 1rem;">
+      Start Your Project
+    </a>
+  </header>
+
+  <!-- SCROLL-TRIGGERED VIDEO -->
+  <section class="video-section">
+    <div class="video-wrapper">
+      <video
+        id="scrollVideo"
+        preload="auto"
+        muted
+        playsinline
+        disablePictureInPicture
+        controlslist="noplaybackrate noshowduration nodefaults nofullscreen"
+      >
+        <source src="7188938_Business_Businessman_1280x720.mp4" type="video/mp4" />
+        Your browser does not support HTML video.
+      </video>
+      <div class="video-shield"></div>
+    </div>
+  </section>
+
+  <!-- CAPABILITIES DETAIL -->
+  <section class="capabilities-detail" id="capabilities">
+
+    <!-- CORPORATE BRANDING -->
+    <div class="capability-block">
+      <div class="cap-text">
+        <h2>Corporate Branding</h2>
+        <p>
+          Branding is the soul of your business made visible. We harmonize strategy
+          and design to create cohesive visual identities that resonate across every
+          physical touchpoint. From logo application on premium merchandise to
+          defining the aesthetic of executive stationery, we ensure your brand tells
+          a unified story of professionalism and quality.
+        </p>
+        <p>
+          Our approach ensures that every branded asset, whether a uniform or a
+          corporate gift, reinforces your market positioning and leaves a lasting,
+          high-value impression on clients and partners alike.
+        </p>
+      </div>
+
+      <div class="cap-visual">
+        <img
+          src="br.gif"
+          alt="Corporate Branding"
+        />
+      </div>
+    </div>
+
+    <!-- PRECISION PRINTING -->
+    <div class="capability-block">
+      <div class="cap-text">
+        <h2>Precision Printing</h2>
+        <p>
+          Printing is where digital design meets tactile reality. We utilize
+          state-of-the-art technology to deliver crisp colors, exact alignments,
+          and premium finishes on a vast array of substrates. We specialize in
+          turning high-stakes concepts into physical marketing assets, stationery,
+          and large-format displays that look as good in hand as they do on screen.
+        </p>
+        <p>
+          Whether it is offset printing for high-volume runs or digital printing
+          for speed and customization, we guarantee the material quality and color
+          accuracy necessary to represent a serious enterprise.
+        </p>
+      </div>
+
+      <div class="cap-visual">
+        <img
+          src="print.gif"
+          alt="Precision Printing"
+        />
+      </div>
+    </div>
+
+    <!-- STRUCTURAL PACKAGING -->
+    <div class="capability-block">
+      <div class="cap-text">
+        <h2>Structural Packaging</h2>
+        <p>
+          Packaging is the first physical interaction a customer has with your
+          product; it is the silent salesman. We design and manufacture custom
+          structural packaging solutions that balance product protection with
+          premium unboxing experiences. We transform standard commodities into
+          luxury offerings through precision engineering and high-end finishing
+          techniques.
+        </p>
+        <p>
+          From rigid boxes for luxury goods to eco-friendly mailers for high-volume
+          e-commerce, our packaging solutions are designed to be impossible to
+          ignore, driving brand perception long before the product itself is revealed.
+        </p>
+      </div>
+
+      <div class="cap-visual">
+        <img
+          src="pk.gif"
+          alt="Structural Packaging"
+        />
+      </div>
+    </div>
+
+  </section>
+
+  <!-- SERVICES SUMMARY -->
+  <section class="services" id="quote">
+    <h2 class="section-title">Branding Capabilities</h2>
+
+    <div class="grid">
+
+      <div class="card-3d-wrap">
+        <a
+          href="https://wa.me/2347016970804?text=I%20am%20interested%20in%20Precision%20Printing%20services"
+          class="card"
+          target="_blank"
+          rel="noopener"
+        >
+          <div>
+            <h3>Precision Printing</h3>
+            <p>
+              High-definition offset, digital, and large-format printing for
+              marketing collaterals, stationery, and corporate identity pieces.
+            </p>
+          </div>
+          <div class="price">Request Custom Quote →</div>
+        </a>
+      </div>
+
+      <div class="card-3d-wrap">
+        <a
+          href="https://wa.me/2347016970804?text=I%20am%20interested%20in%20Corporate%20Branding%20and%20Gifts"
+          class="card"
+          target="_blank"
+          rel="noopener"
+        >
+          <div>
+            <h3>Corporate Branding & Gifts</h3>
+            <p>
+              Bespoke executive gift boxes, branded apparel, merchandise,
+              and promotional assets customized to your brand identity.
+            </p>
+          </div>
+          <div class="price">Request Custom Quote →</div>
+        </a>
+      </div>
+
+      <div class="card-3d-wrap">
+        <a
+          href="https://wa.me/2347016970804?text=I%20am%20interested%20in%20Custom%20Structural%20Packaging"
+          class="card"
+          target="_blank"
+          rel="noopener"
+        >
+          <div>
+            <h3>Custom Structural Packaging</h3>
+            <p>
+              Premium rigid boxes, mailers, product sleeves, and eco-friendly
+              packaging designed for maximum unboxing impact.
+            </p>
+          </div>
+          <div class="price">Request Custom Quote →</div>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 The 2am Consultant. All rights reserved.</p>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+
+      // LIVE WAT CLOCK
+      function updateWATClock() {
+        const options = {
+          timeZone: 'Africa/Lagos',
+          hour: '2-digit',
+          minute: '2-digit',
+          second: '2-digit',
+          hour12: false
+        };
+
+        const formatter = new Intl.DateTimeFormat([], options);
+        document.getElementById('clock').innerText =
+          formatter.format(new Date()) + ' WAT';
+      }
+
+      setInterval(updateWATClock, 1000);
+      updateWATClock();
+
+      // SCROLL-TRIGGERED VIDEO
+      const video = document.getElementById('scrollVideo');
+
+      if (video) {
+        video.muted = true;
+        video.loop = false;
+
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              video.currentTime = 0;
+
+              const playPromise = video.play();
+
+              if (playPromise !== undefined) {
+                playPromise.catch(error => {
+                  console.log("Autoplay context note:", error);
+                });
+              }
+            } else {
+              video.pause();
+            }
+          });
+        }, {
+          threshold: 0.25
+        });
+
+        observer.observe(video);
+      }
+
+      // 3D TILT EFFECT FOR SERVICE CARDS
+      const cards = document.querySelectorAll('.card');
+
+      cards.forEach(card => {
+        const wrapper = card.parentElement;
+
+        wrapper.addEventListener('mousemove', (e) => {
+          const rect = wrapper.getBoundingClientRect();
+
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+
+          const centerX = rect.width / 2;
+          const centerY = rect.height / 2;
+
+          const rotateX = ((y - centerY) / centerY) * -12;
+          const rotateY = ((x - centerX) / centerX) * 12;
+
+          card.style.transform =
+            `rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateZ(10px)`;
+        });
+
+        wrapper.addEventListener('mouseleave', () => {
+          card.style.transform =
+            'rotateX(0deg) rotateY(0deg) translateZ(0px)';
+        });
+      });
+
+      // HERO HEADING PARALLAX
+      const hero = document.getElementById('hero');
+      const heading = document.getElementById('tiltHeading');
+
+      if (hero && heading) {
+        hero.addEventListener('mousemove', (e) => {
+          const rect = hero.getBoundingClientRect();
+
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+
+          heading.style.transform =
+            `translate3d(${x * 20}px, ${y * 20}px, 20px)
+             rotateX(${-y * 10}deg)
+             rotateY(${x * 10}deg)`;
+        });
+
+        hero.addEventListener('mouseleave', () => {
+          heading.style.transform =
+            'translate3d(0, 0, 0) rotateX(0deg) rotateY(0deg)';
+        });
+      }
+
+      // 3D TILT EFFECT FOR WIDE GIF VISUALS
+      const visuals = document.querySelectorAll('.cap-visual');
+
+      visuals.forEach(visual => {
+        visual.addEventListener('mousemove', (e) => {
+          const rect = visual.getBoundingClientRect();
+
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+
+          const rotateX = y * -5;
+          const rotateY = x * 5;
+
+          visual.style.transform =
+            `translateZ(30px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+        });
+
+        visual.addEventListener('mouseleave', () => {
+          visual.style.transform =
+            'translateZ(10px) rotateX(0deg) rotateY(0deg)';
+        });
+      });
+
+    });
+  </script>
+
+</body>
+</html>
